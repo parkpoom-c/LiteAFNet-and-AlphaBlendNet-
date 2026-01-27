@@ -1,4 +1,4 @@
-# Sea Turtle Fusion Classification (RGB + Sobel + Histogram)
+# A Deep Learning-Based Fusion Framework for Robust Fine-Grained Classification of Sea Turtles in Support of Marine Biodiversity
 [Parkpoom Chaisiriprasert](https://scholar.google.com/citations?user=i1xYr4EAAAAJ&hl=en), [Apicha Deearom](https://scholar.google.com/citations?user=8apYIFsAAAAJ&hl=en)
 
 A multi-input deep learning framework for **fine-grained sea turtle species classification** under challenging underwater conditions.  
@@ -10,9 +10,8 @@ This project fuses **appearance** and **structural cues** to improve robustness 
 
 This repository provides code for a multi-input classification pipeline that integrates:
 
-- **RGB appearance** (semantic/color information)
+- **Color Histogram** (semantic/color information)
 - **Sobel edge maps** (morphological/structural cues)
-- **Grayscale histogram (256 bins)** (global intensity distribution)
 
 The framework is built on **ResNet-50** and supports multiple fusion strategies via lightweight modules.
 
