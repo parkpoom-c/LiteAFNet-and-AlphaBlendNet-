@@ -1,5 +1,5 @@
 # Sea Turtle Fusion Classification (RGB + Sobel + Histogram)
-[Parkpoom Chaisiriprasert](), [Apicha Deearom](https://orcid.org/0009-0002-2285-2952)
+[Parkpoom Chaisiriprasert](https://scholar.google.com/citations?user=i1xYr4EAAAAJ&hl=en), [Apicha Deearom](https://scholar.google.com/citations?user=8apYIFsAAAAJ&hl=en)
 
 A multi-input deep learning framework for **fine-grained sea turtle species classification** under challenging underwater conditions.  
 This project fuses **appearance** and **structural cues** to improve robustness against occlusion, low illumination, and noisy backgrounds.
